@@ -79,11 +79,11 @@ const ahmad = {
 
 ## 🚀 Featured Projects
 
-| Project | What it is | Stack | Live |
+| Project | What it is | Stack | Link |
 |---|---|---|---|
-| **FilmyBit** | Movie / entertainment content portal | WordPress · PHP · MySQL | [filmybit.com](https://filmybit.com) |
-| **GlowKaro** | Skincare & cosmetics e-commerce platform | WooCommerce · PHP · JavaScript | [glowkaro.com](https://glowkaro.com) |
-| **AyahNest** | Online learning platform — 1-on-1 courses for global students | WordPress · PHP · CSS | [ayahnest.com](https://ayahnest.com) |
+| **woocommerce-snippets** | 30 copy-paste PHP snippets that fix real store problems | PHP · WooCommerce · WordPress | [GitHub](https://github.com/ahmadraza-developer/woocommerce-snippets) |
+
+More open-source tools are on the way — follow along or contribute!
 
 ---
 
