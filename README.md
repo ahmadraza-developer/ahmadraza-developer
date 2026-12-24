@@ -77,9 +77,9 @@ const ahmad = {
 
 | Project | What it is | Stack | Link |
 |---|---|---|---|
-| **Coming soon** | A new open-source developer tool — currently researching real developer pain points | PHP · JavaScript | — |
+| **[DevKit](https://github.com/ahmadraza-developer/devkit)** | 15+ developer tools in one page — JSON, JWT, regex, Base64, UUID, cron & more, 100% in your browser | JavaScript | [Live demo](https://ahmadraza-developer.github.io/devkit/) |
 
-Follow along — the first tool launches after research, built around a real problem developers face every day.
+DevKit is live — built around a real problem: developers juggle 6+ tools a day and every switch breaks focus. Contributions welcome, every tool is a good first issue.
 
 ---
 
