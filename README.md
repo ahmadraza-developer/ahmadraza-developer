@@ -122,6 +122,14 @@ DSTP 3.0, Batch-03 · Issued July 2026 · Cert ID: `PYCV466MK` · [Verify](https
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmadraza-developer&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 </p>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ahmadraza-developer/ahmadraza-developer/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ahmadraza-developer/ahmadraza-developer/output/github-contribution-grid-snake.svg" />
+    <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/ahmadraza-developer/ahmadraza-developer/output/github-contribution-grid-snake.svg" />
+  </picture>
+</p>
+
 ---
 
 ## 🤝 Let's Build Something
