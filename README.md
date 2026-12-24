@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="https://github.com/ahmadraza-developer">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=I+build+web+applications+%26+e-commerce+platforms;PHP+%7C+JavaScript+%7C+MySQL+%7C+WordPress;Clean+code.+Fast+performance.+Real+products." alt="I build web applications and e-commerce platforms" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=I+build+web+applications+%26+developer+tools;PHP+%7C+JavaScript+%7C+MySQL+%7C+REST+APIs;Clean+code.+Fast+performance.+Real+products." alt="I build web applications and developer tools" />
   </a>
 </p>
 
@@ -30,24 +30,24 @@
 
 ## 👨‍💻 About Me
 
-I'm **Ahmad Raza**, a software developer from **Pakistan** with **2 years of hands-on experience** building web applications, e-commerce platforms and content portals that real people use every day.
+I'm **Ahmad Raza**, a software developer from **Pakistan** with **2 years of hands-on experience** building web applications and developer tools that real people use every day.
 
 ```javascript
 const ahmad = {
   role: "Software Developer",
   location: "Pakistan",
-  stack: ["PHP", "JavaScript", "HTML5", "CSS3", "MySQL", "WordPress", "WooCommerce"],
-  focus: ["Web Applications", "E-commerce", "Custom Plugins", "Performance"],
+  stack: ["PHP", "JavaScript", "HTML5", "CSS3", "MySQL", "REST APIs"],
+  focus: ["Web Applications", "Developer Tools", "APIs", "Performance"],
   currentlyBuilding: "Open-source tools for web developers",
   openTo: "Freelance projects & collaboration"
 };
 ```
 
-- 🔭 Building web applications and e-commerce platforms
-- 🧩 Developing custom plugins, snippets and developer tools
+- 🔭 Building web applications and developer tools
+- 🧩 Developing open-source tools that solve real developer problems
 - ⚡ Obsessed with clean code, fast load times and smooth UX
 - 🌱 Growing in open source — one useful repository at a time
-- 💬 Ask me about **PHP, JavaScript, WordPress development, WooCommerce, MySQL**
+- 💬 Ask me about **PHP, JavaScript, MySQL, REST APIs, web development**
 - 📫 Reach me through my **[portfolio](https://ahmad-raza-official.vercel.app/)** or **[Truelancer](https://www.truelancer.com/freelancer/ahmadraza3135)**
 
 ---
@@ -55,7 +55,7 @@ const ahmad = {
 ## 🛠️ Languages & Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=php,js,html,css,mysql,wordpress,git,github,vscode" alt="PHP, JavaScript, HTML, CSS, MySQL, WordPress, Git, GitHub, VS Code" />
+  <img src="https://skillicons.dev/icons?i=php,js,html,css,mysql,git,github,vscode" alt="PHP, JavaScript, HTML, CSS, MySQL, Git, GitHub, VS Code" />
 </p>
 
 **Languages**
@@ -65,10 +65,6 @@ const ahmad = {
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
-**Frameworks & Platforms**
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
-![WooCommerce](https://img.shields.io/badge/WooCommerce-96588A?style=flat-square&logo=woocommerce&logoColor=white)
-![Elementor](https://img.shields.io/badge/Elementor-92003B?style=flat-square&logo=elementor&logoColor=white)
 
 **Tools**
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
@@ -81,35 +77,28 @@ const ahmad = {
 
 | Project | What it is | Stack | Link |
 |---|---|---|---|
-| **woocommerce-snippets** | 30 copy-paste PHP snippets that fix real store problems | PHP · WooCommerce · WordPress | [GitHub](https://github.com/ahmadraza-developer/woocommerce-snippets) |
+| **Coming soon** | A new open-source developer tool — currently researching real developer pain points | PHP · JavaScript | — |
 
-More open-source tools are on the way — follow along or contribute!
+Follow along — the first tool launches after research, built around a real problem developers face every day.
 
 ---
 
 ## 💻 Code I Write
 
-A real snippet from my e-commerce work — hide prices for logged-out visitors and show a login prompt instead:
+Clean, readable code — a small PHP utility I use to generate URL-safe slugs:
 
 ```php
-add_filter( 'woocommerce_get_price_html', 'ar360_hide_price_logged_out', 10, 2 );
-
-function ar360_hide_price_logged_out( $price, $product ) {
-    if ( ! is_user_logged_in() ) {
-        return '<a href="' . esc_url( wp_login_url( get_permalink( $product->get_id() ) ) ) . '">Login to see price</a>';
-    }
-    return $price;
+function ar360_slugify( string $text ): string {
+    $text = strtolower( trim( $text ) );
+    $text = preg_replace( '/[^a-z0-9]+/', '-', $text );
+    return trim( $text, '-' );
 }
+
+// ar360_slugify( 'Hello World! 2026' ) → 'hello-world-2026'
 ```
 
 ---
 
-## 🏆 Certification
-
-**WordPress Development — DigiSkills.pk** (Ignite & Virtual University)
-DSTP 3.0, Batch-03 · Issued July 2026 · Cert ID: `PYCV466MK` · [Verify](https://digiskills.pk/verify/)
-
----
 
 ## 📊 GitHub Stats
 
@@ -134,7 +123,7 @@ DSTP 3.0, Batch-03 · Issued July 2026 · Cert ID: `PYCV466MK` · [Verify](https
 
 ## 🤝 Let's Build Something
 
-Have a web application, e-commerce platform or custom plugin in mind?
+Have a web application or developer tool in mind?
 
 **Portfolio:** [ahmad-raza-official.vercel.app](https://ahmad-raza-official.vercel.app/) · **Hire me:** [Truelancer — Ahmad Raza](https://www.truelancer.com/freelancer/ahmadraza3135)
 
